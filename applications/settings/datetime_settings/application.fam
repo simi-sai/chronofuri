@@ -1,0 +1,9 @@
+App(
+    appid="datetime_settings",
+    name="Date & Time",
+    apptype=FlipperAppType.SETTINGS,
+    entry_point="datetime_settings",
+    requires=["gui"],
+    stack_size=1 * 1024,
+    order=90,
+)

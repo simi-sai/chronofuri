@@ -5,7 +5,7 @@ App(
     provides=[
         "passport",
         "system_settings",
-        "clock_settings",
+        "datetime_settings",
         "about",
     ],
 )

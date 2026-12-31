@@ -62,6 +62,7 @@ Small applications providing configuration for basic firmware and its services.
 
 - `about`               - Small About application that shows flipper info
 - `bt_settings_app`     - Bluetooth options
+- `datetime_settings` - Date & Time configuration
 - `desktop_settings`    - Desktop configuration
 - `dolphin_passport`    - Dolphin passport app
 - `notification_settings` - LCD brightness, sound volume, etc configuration
